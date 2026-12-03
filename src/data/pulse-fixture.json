@@ -1,0 +1,219 @@
+{
+  "date": "2026-04-01",
+  "generated_at": "2026-04-01T12:00:00.000Z",
+  "items": [
+    {
+      "id": "fixture000000001",
+      "rank": 1,
+      "title": "open-responses — OpenAI-compatible response API for local models",
+      "url": "https://github.com/example/open-responses",
+      "discussion_url": "https://news.ycombinator.com/item?id=1",
+      "source": "hn",
+      "metric_label": "412 pts",
+      "tag": "devtools",
+      "why_builders_care": "Drop-in Responses API shim so apps can swap hosted models for local runtimes without rewriting clients."
+    },
+    {
+      "id": "fixture000000002",
+      "rank": 2,
+      "title": "acme/agent-runtime",
+      "url": "https://github.com/acme/agent-runtime",
+      "source": "github",
+      "metric_label": "1.4k ★",
+      "tag": "agents",
+      "why_builders_care": "Minimal durable agent loop with tool timeouts and replayable traces — useful for production debugging."
+    },
+    {
+      "id": "fixture000000003",
+      "rank": 3,
+      "title": "moonshot/kimi-k2.5",
+      "url": "https://openrouter.ai/moonshot/kimi-k2.5",
+      "source": "openrouter",
+      "metric_label": "FREE tier",
+      "tag": "models",
+      "why_builders_care": "New free OpenRouter model with long context — cheap way to prototype retrieval-heavy workflows."
+    },
+    {
+      "id": "fixture000000004",
+      "rank": 4,
+      "title": "Shipyard CI",
+      "url": "https://www.producthunt.com/posts/shipyard-ci",
+      "discussion_url": "https://www.producthunt.com/posts/shipyard-ci",
+      "source": "producthunt",
+      "metric_label": "210 ▲",
+      "tag": "launches",
+      "why_builders_care": "Preview environments per PR with shared DB snapshots — cuts merge-queue flakiness for fullstack apps."
+    },
+    {
+      "id": "fixture000000005",
+      "rank": 5,
+      "title": "LocalLLaMA: Q4_K_M GGUF pack for 70B on 48GB VRAM",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/example",
+      "source": "reddit",
+      "metric_label": "r/LocalLLaMA",
+      "tag": "open-source",
+      "why_builders_care": "Quant pack + command notes that fit 70B on a single 48GB card for offline evals."
+    },
+    {
+      "id": "fixture000000006",
+      "rank": 6,
+      "title": "vectorlite — SQLite extension for ANN search",
+      "url": "https://github.com/example/vectorlite",
+      "source": "github",
+      "metric_label": "820 ★",
+      "tag": "open-source",
+      "why_builders_care": "Add vector search to existing SQLite apps without standing up a separate vector DB."
+    },
+    {
+      "id": "fixture000000007",
+      "rank": 7,
+      "title": "Show HN: Tracebench — LLM eval harness for tool-calling",
+      "url": "https://tracebench.dev",
+      "discussion_url": "https://news.ycombinator.com/item?id=2",
+      "source": "hn",
+      "metric_label": "186 pts",
+      "tag": "devtools",
+      "why_builders_care": "Scores tool-call accuracy and latency across providers with reproducible fixtures."
+    },
+    {
+      "id": "fixture000000008",
+      "rank": 8,
+      "title": "Claude Prompt Cache Inspector",
+      "url": "https://www.producthunt.com/posts/prompt-cache-inspector",
+      "source": "producthunt",
+      "metric_label": "154 ▲",
+      "tag": "devtools",
+      "why_builders_care": "Visualizes cache hit rates so you can cut Anthropic bill waste on repeated system prompts."
+    },
+    {
+      "id": "fixture000000009",
+      "rank": 9,
+      "title": "deepseek/r1-distill-qwen-32b",
+      "url": "https://openrouter.ai/deepseek/r1-distill-qwen-32b",
+      "source": "openrouter",
+      "metric_label": "$0.14/1M in",
+      "tag": "models",
+      "why_builders_care": "Reasoning distill at low input cost — strong default for batch analysis jobs."
+    },
+    {
+      "id": "fixture000000010",
+      "rank": 10,
+      "title": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "source": "github",
+      "metric_label": "2.1k ★",
+      "tag": "agents",
+      "why_builders_care": "Python agent that drives real browsers with structured actions — faster path to web automation demos."
+    },
+    {
+      "id": "fixture000000011",
+      "rank": 11,
+      "title": "SideProject: InboxZero for GitHub notifications",
+      "url": "https://www.reddit.com/r/SideProject/comments/example2",
+      "source": "reddit",
+      "metric_label": "r/SideProject",
+      "tag": "launches",
+      "why_builders_care": "Filters noisy GH notifications into actionable digests so maintainers stop missing reviews."
+    },
+    {
+      "id": "fixture000000012",
+      "rank": 12,
+      "title": "pgvector 0.9 HNSW filtering",
+      "url": "https://news.ycombinator.com/item?id=3",
+      "source": "hn",
+      "metric_label": "290 pts",
+      "tag": "open-source",
+      "why_builders_care": "Faster filtered ANN in Postgres — reduces the need to dual-write embeddings elsewhere."
+    },
+    {
+      "id": "fixture000000013",
+      "rank": 13,
+      "title": "Warp Agents (public beta)",
+      "url": "https://www.producthunt.com/posts/warp-agents",
+      "source": "producthunt",
+      "metric_label": "320 ▲",
+      "tag": "agents",
+      "why_builders_care": "Terminal-native agents with team shared workflows — useful if your ops already live in Warp."
+    },
+    {
+      "id": "fixture000000014",
+      "rank": 14,
+      "title": "google/gemma-3-27b-it",
+      "url": "https://openrouter.ai/google/gemma-3-27b-it",
+      "source": "openrouter",
+      "metric_label": "$0.08/1M in",
+      "tag": "models",
+      "why_builders_care": "Instruction-tuned 27B with competitive quality/price for chat and light coding tasks."
+    },
+    {
+      "id": "fixture000000015",
+      "rank": 15,
+      "title": "sst/opencode",
+      "url": "https://github.com/sst/opencode",
+      "source": "github",
+      "metric_label": "980 ★",
+      "tag": "devtools",
+      "why_builders_care": "Open coding agent CLI with provider plugins — alternative when you want local control over Cursor-like flows."
+    },
+    {
+      "id": "fixture000000016",
+      "rank": 16,
+      "title": "vibecoding: One-file Next.js SaaS starter",
+      "url": "https://www.reddit.com/r/vibecoding/comments/example3",
+      "source": "reddit",
+      "metric_label": "r/vibecoding",
+      "tag": "launches",
+      "why_builders_care": "Auth + Stripe + dashboard in a single route file — fastest scaffold for weekend MVPs."
+    },
+    {
+      "id": "fixture000000017",
+      "rank": 17,
+      "title": "MarkItDown — convert docs to LLM-ready markdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "discussion_url": "https://news.ycombinator.com/item?id=4",
+      "source": "hn",
+      "metric_label": "510 pts",
+      "tag": "devtools",
+      "why_builders_care": "Reliable PDF/Office → markdown pipeline for RAG ingestion without custom parsers."
+    },
+    {
+      "id": "fixture000000018",
+      "rank": 18,
+      "title": "Firecrawl /extract structured mode",
+      "url": "https://www.producthunt.com/posts/firecrawl-extract",
+      "source": "producthunt",
+      "metric_label": "188 ▲",
+      "tag": "launches",
+      "why_builders_care": "Schema-guided web extract cuts brittle CSS scrapers for competitor and pricing monitors."
+    },
+    {
+      "id": "fixture000000019",
+      "rank": 19,
+      "title": "mlx-lm 0.23 with speculative decoding",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "source": "github",
+      "metric_label": "640 ★",
+      "tag": "open-source",
+      "why_builders_care": "Faster Apple Silicon local inference — better UX for on-device coding assistants."
+    },
+    {
+      "id": "fixture000000020",
+      "rank": 20,
+      "title": "qwen/qwen3-coder-free",
+      "url": "https://openrouter.ai/qwen/qwen3-coder-free",
+      "source": "openrouter",
+      "metric_label": "FREE tier",
+      "tag": "models",
+      "why_builders_care": "Free coding model on OpenRouter for CI bots and high-volume PR summaries."
+    }
+  ],
+  "x_thread": [
+    "Builder Pulse 2026-04-01: top AI & developer launches for your morning.",
+    "1/ open-responses — OpenAI-compatible Responses API for local models. Drop-in client swap.",
+    "2/ acme/agent-runtime hits 1.4k ★ — durable loops + replayable traces.",
+    "3/ moonshot/kimi-k2.5 lands FREE on OpenRouter — long-context prototyping without spend.",
+    "4/ Shipyard CI + Tracebench + vectorlite round out today's tooling stack.",
+    "Full top 20 + links: https://clientwise.tech/pulse"
+  ],
+  "linkedin_post": "Builder Pulse — 2026-04-01\n\nToday's top AI & developer launches:\n\n1. open-responses — local Responses API shim\n2. acme/agent-runtime — durable agent loops\n3. kimi-k2.5 FREE on OpenRouter\n4. Shipyard CI preview envs\n5. vectorlite ANN in SQLite\n\nhttps://clientwise.tech/pulse"
+}
